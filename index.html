@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Instructor's Roadmap: Onboarding Checklist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #F0F4F8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .card {
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-[#00695C] text-white py-10 px-4 shadow-lg">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-black mb-3">The Instructor's Roadmap</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90 max-w-3xl mx-auto">
+                Your mandatory "Clear to Start" onboarding checklist for the City of Long Beach Contract Class Program.
+            </p>
+            <div class="mt-6 flex justify-center space-x-4 text-sm">
+                <span class="px-4 py-2 bg-white text-[#00695C] rounded-full font-bold shadow-md">📋 Prepare</span>
+                <span class="px-4 py-2 bg-[#EF6C00] text-white rounded-full font-bold shadow-md">✅ Clear</span>
+                <span class="px-4 py-2 bg-[#1565C0] text-white rounded-full font-bold shadow-md">🚀 Teach</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="col-span-1 md:col-span-2 bg-white p-6 rounded-xl shadow-md border-l-8 border-[#EF6C00]">
+            <h2 class="text-2xl font-bold text-[#00695C] mb-3">👋 Welcome, Partner!</h2>
+            <p class="text-lg leading-relaxed text-gray-600">
+                Before you can lead your first session, there are a few administrative hurdles we must clear. 
+                As an independent contractor, you are a business partner with the City. This roadmap ensures compliance 
+                with legal, safety, and financial requirements. <strong>You cannot teach or be paid until these steps are complete.</strong>
+            </p>
+        </div>
+
+        <div class="col-span-1 md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-6 mb-2">
+            <div class="md:col-span-2 bg-white p-6 rounded-xl shadow-md border-t-4 border-[#1565C0]">
+                <h3 class="text-lg font-bold text-[#1565C0] mb-3 flex items-center"><span class="mr-2">📅</span> Proposal Deadlines</h3>
+                <p class="text-sm text-gray-600 mb-4">Great classes don't just happen; they are planned months in advance. Keep these quarterly submission deadlines in mind!</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="bg-blue-50 p-3 rounded-lg"><p class="text-xs text-gray-500 uppercase font-bold">Winter</p><p class="font-bold text-[#00695C]">July 29</p></div>
+                    <div class="bg-green-50 p-3 rounded-lg"><p class="text-xs text-gray-500 uppercase font-bold">Spring</p><p class="font-bold text-[#00695C]">Oct 29</p></div>
+                    <div class="bg-yellow-50 p-3 rounded-lg"><p class="text-xs text-gray-500 uppercase font-bold">Summer</p><p class="font-bold text-[#00695C]">Jan 29</p></div>
+                    <div class="bg-orange-50 p-3 rounded-lg"><p class="text-xs text-gray-500 uppercase font-bold">Fall</p><p class="font-bold text-[#00695C]">Apr 29</p></div>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-[#00695C] to-[#004D40] text-white p-6 rounded-xl shadow-md relative overflow-hidden">
+                <span class="text-6xl absolute -bottom-4 -right-2 opacity-20">💡</span>
+                <h4 class="font-bold text-lg mb-2 text-[#EF6C00]">The Equity Advantage</h4>
+                <p class="text-sm opacity-90">Did you know? Propose classes at <strong>Underserved Facilities</strong> or for <strong>Seniors (55+)</strong> to have your Admin/Publicity fee waived! You keep a straight 65% split of the gross revenue.</p>
+            </div>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl shadow-md">
+            <div class="flex items-center mb-4">
+                <span class="text-4xl mr-3">📝</span>
+                <h3 class="text-xl font-bold text-gray-800">1. The Paperwork Trifecta</h3>
+            </div>
+            <p class="text-gray-600 mb-4">To get you set up in our system (and get you paid), we need three key documents on file immediately.</p>
+            <ul class="space-y-3 text-sm">
+                <li class="flex items-start">
+                    <span class="text-[#EF6C00] font-bold mr-2">1.</span>
+                    <span><strong>New Vendor Add Form:</strong> Establishes you as an authorized City vendor. <em class="text-gray-500">Staff will fill this out based on the information provided in your W-9.</em></span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-[#EF6C00] font-bold mr-2">2.</span>
+                    <span><strong>EFT Authorization:</strong> Optional but highly recommended for Direct Deposit. Faster and more secure than paper checks.</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-[#EF6C00] font-bold mr-2">3.</span>
+                    <span><strong>W-9 Form:</strong> Required for tax reporting as an Independent Contractor.</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl shadow-md">
+            <div class="flex items-center mb-4">
+                <span class="text-4xl mr-3">💼</span>
+                <h3 class="text-xl font-bold text-gray-800">2. License to Operate</h3>
+            </div>
+            <p class="text-gray-600 mb-4">You are running a business. All instructors must hold a valid license to operate within Long Beach. <em class="text-sm text-gray-500 block mt-1">Note: You are not required to provide us proof of this as we trust you are compliant.</em></p>
+            <div class="grid grid-cols-1 gap-4">
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-[#00695C]">Standard Business License</h4>
+                    <p class="text-sm text-gray-600">Required for most instructors. Apply online or at City Hall.</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-[#00695C]">Non-Profit Exemption</h4>
+                    <p class="text-sm text-gray-600">For qualifying 501(c)(3) orgs. Requires IRS determination letter.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-span-1 md:col-span-2 bg-white p-8 rounded-xl shadow-md">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6">
+                <div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-4xl mr-3">🛡️</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-800">3. Risk Management & Insurance</h3>
+                    </div>
+                    <p class="text-gray-600 max-w-2xl">
+                        To protect yourself and the City, you must carry General Liability insurance. 
+                        The policy must include a separate endorsement page naming <strong>"The City of Long Beach"</strong> as Additional Insured.
+                        <strong>Insurer Rating:</strong> Must be <strong>A:VIII</strong> or better.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="chart-container">
+                    <canvas id="insuranceChart"></canvas>
+                </div>
+                <div class="space-y-4">
+                    <div class="bg-[#E0F2F1] p-4 rounded-lg border-l-4 border-[#00695C]">
+                        <h4 class="font-bold text-[#00695C]">CRITICAL REQUIREMENT</h4>
+                        <p class="text-sm text-gray-700 mt-1">
+                            Listing the City as a "Certificate Holder" is <strong>NOT</strong> enough. 
+                            You must have the specific <strong>Additional Insured Endorsement</strong> language.
+                        </p>
+                    </div>
+                    <div class="bg-[#FFF3E0] p-4 rounded-lg border-l-4 border-[#EF6C00]">
+                        <h4 class="font-bold text-[#EF6C00]">Waivers?</h4>
+                        <p class="text-sm text-gray-700 mt-1">
+                            Extremely rare. Only considered for low-risk activities (no driving, no hazards, full supervision). 
+                        </p>
+                    </div>
+                    <div class="bg-[#E8EAF6] p-4 rounded-lg border-l-4 border-[#1565C0]">
+                        <h4 class="font-bold text-[#1565C0]">Need a Quote?</h4>
+                        <p class="text-sm text-gray-700 mt-1">
+                            Information is available for prospective instructors to contact Risk Management to obtain a quote for insurance services. This is the easiest way to ensure you have sufficient coverages!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl shadow-md">
+            <div class="flex items-center mb-4">
+                <span class="text-4xl mr-3">👆</span>
+                <h3 class="text-xl font-bold text-gray-800">4. Safety Clearance</h3>
+            </div>
+            <p class="text-gray-600 mb-4">We prioritize the safety of all participants.</p>
+            <div class="flex flex-col space-y-3">
+                <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <span class="text-2xl mr-3">🔍</span>
+                    <div>
+                        <span class="font-bold block">Live Scan</span>
+                        <span class="text-sm">Mandatory DOJ background check for all instructors and subs.</span>
+                    </div>
+                </div>
+                <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <span class="text-2xl mr-3">🛑</span>
+                    <div>
+                        <span class="font-bold block">No Clearance, No Class</span>
+                        <span class="text-sm">You cannot begin teaching until we receive official clearance.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl shadow-md border-l-4 border-[#1565C0]">
+            <div class="flex items-center mb-4">
+                <span class="text-4xl mr-3">💻</span>
+                <h3 class="text-xl font-bold text-gray-800">5. Digital Access (LB RecConnect)</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Manage your rosters and verify attendance through our online portal.</p>
+            <ul class="space-y-3 text-sm text-gray-700">
+                <li class="flex items-start">
+                    <span class="text-[#1565C0] font-bold mr-2">🔗</span>
+                    <span><strong>Access:</strong> Visit <a href="https://www.longbeach.gov/park" class="text-blue-600 hover:underline">longbeach.gov/park</a> and click "Classes" then "My Account".</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-[#1565C0] font-bold mr-2">👤</span>
+                    <span><strong>Login:</strong> Your login ID is your email address.</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-[#1565C0] font-bold mr-2">🔑</span>
+                    <span><strong>First Time?</strong> Click "Forgotten?" to reset your password. <em>Please do not create multiple accounts!</em></span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl shadow-md">
+            <div class="flex items-center mb-4">
+                <span class="text-4xl mr-3">📢</span>
+                <h3 class="text-xl font-bold text-gray-800">6. Marketing Setup</h3>
+            </div>
+            <p class="text-gray-600 mb-4">
+                We want to show you off! Prepare your "Instructor Bio" using the <strong>Third Person</strong> (e.g., "She teaches...").
+            </p>
+            <div class="chart-container" style="height: 180px;">
+                <canvas id="bioChart"></canvas>
+            </div>
+            <div class="mt-4 text-sm text-gray-500 text-center mb-6">
+                *Submit one headshot and one action photo (JPEG).
+            </div>
+            
+            <div class="bg-[#FFF3E0] p-4 rounded-lg border border-[#EF6C00]">
+                <h4 class="font-bold text-[#EF6C00] mb-2 text-center">📝 Tips for a Great Class Description</h4>
+                <ul class="text-sm text-gray-700 space-y-2 list-disc list-inside">
+                    <li><strong>Focus on Benefits:</strong> What will students take away from your class?</li>
+                    <li><strong>Be Concise:</strong> Keep it between 25-50 words for the brochure.</li>
+                    <li><strong>Use Active Verbs:</strong> Start sentences with action words (e.g., "Learn," "Create," "Explore").</li>
+                    <li><strong>No Logistics:</strong> Don't include price, dates, or times here (we format that separately).</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-span-1 md:col-span-2 bg-[#00695C] text-white p-8 rounded-xl shadow-md mt-2">
+            <div class="flex items-center mb-6">
+                <span class="text-4xl mr-3">✍️</span>
+                <h3 class="text-2xl font-bold">7. The Final Step: The Personal Service Agreement (PSA)</h3>
+            </div>
+            <p class="mb-8 opacity-90">
+                This is the "Green Light." You cannot begin teaching or receive a single dollar until this document is fully executed.
+                Follow the strict signature order:
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-gray-800">
+                <div class="bg-white p-6 rounded-lg shadow-lg relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-gray-200 text-gray-600 font-bold px-2 py-1 rounded-bl text-xs">STEP 1</div>
+                    <div class="text-center">
+                        <span class="text-4xl mb-2 block">👤</span>
+                        <h4 class="font-bold text-lg mb-2">You Sign</h4>
+                        <p class="text-sm">Instructor signs the PSA and Attachment A (Scope of Work).</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-gray-200 text-gray-600 font-bold px-2 py-1 rounded-bl text-xs">STEP 2</div>
+                    <div class="text-center">
+                        <span class="text-4xl mb-2 block">⚖️</span>
+                        <h4 class="font-bold text-lg mb-2">Attorney Executes</h4>
+                        <p class="text-sm">City Attorney executes as to form.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg relative overflow-hidden border-4 border-[#EF6C00]">
+                    <div class="absolute top-0 right-0 bg-[#EF6C00] text-white font-bold px-2 py-1 rounded-bl text-xs">FINAL</div>
+                    <div class="text-center">
+                        <span class="text-4xl mb-2 block">🏢</span>
+                        <h4 class="font-bold text-lg mb-2">City Signs</h4>
+                        <p class="text-sm">Director of Parks, Recreation & Marine approves the program. <strong>NOW you are clear to teach!</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-span-1 md:col-span-2 bg-white p-8 rounded-xl shadow-sm border-2 border-dashed border-gray-300 text-center mt-2">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">🤔 Need Help Navigating?</h3>
+            <p class="text-gray-600 mb-6">Our Contract Class team is here to support you every step of the way.</p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                <div class="flex items-center bg-gray-50 py-2 px-4 rounded-full border border-gray-200">
+                    <span class="text-2xl mr-2">📧</span> 
+                    <a href="mailto:ContractClasses@longbeach.gov" class="text-[#1565C0] font-bold hover:underline">ContractClasses@longbeach.gov</a>
+                </div>
+                <div class="flex items-center bg-gray-50 py-2 px-4 rounded-full border border-gray-200">
+                    <span class="text-2xl mr-2">📞</span> 
+                    <span class="text-gray-700 font-bold">(562) 570-3117</span>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500 mt-4">Reach out to Gabriel Cruz (Supervisor) or Erin Frederick-Daraghy (Coordinator)</p>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 text-center mt-4">
+        <p class="text-lg font-bold">City of Long Beach</p>
+        <p class="opacity-75">Department of Parks, Recreation and Marine</p>
+        <p class="mt-4 text-[#EF6C00] font-black tracking-widest uppercase">Parks Make Life Better</p>
+    </footer>
+
+    <script>
+        function wrapLabel(str, maxChars) {
+            if (str.length <= maxChars) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if (currentLine.length + 1 + words[i].length <= maxChars) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        Chart.defaults.font.family = "'Roboto', sans-serif";
+        Chart.defaults.color = '#37474F';
+
+        const insuranceCtx = document.getElementById('insuranceChart').getContext('2d');
+        const insuranceLabels = ['General Liability (Per Occurrence)', 'Aggregate Limit'];
+        const insuranceData = [1, 2]; 
+
+        const wrappedInsuranceLabels = insuranceLabels.map(label => wrapLabel(label, 16));
+
+        new Chart(insuranceCtx, {
+            type: 'bar',
+            data: {
+                labels: wrappedInsuranceLabels,
+                datasets: [{
+                    label: 'Required Coverage (Millions USD)',
+                    data: insuranceData,
+                    backgroundColor: ['#00695C', '#1565C0'],
+                    borderRadius: 6,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            },
+                            label: function(context) {
+                                return context.raw + ' Million USD';
+                            }
+                        }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Required Insurance Liability Limits',
+                        font: { size: 16, weight: 'bold' },
+                        padding: { bottom: 20 }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Amount ($ Millions)' },
+                        ticks: {
+                            callback: function(value) { return '$' + value + 'M'; }
+                        }
+                    }
+                }
+            }
+        });
+
+        const bioCtx = document.getElementById('bioChart').getContext('2d');
+        const bioLabels = ['Brochure Bio', 'Online/Marketing Bio'];
+        const bioData = [50, 125];
+
+        const wrappedBioLabels = bioLabels.map(label => wrapLabel(label, 16));
+
+        new Chart(bioCtx, {
+            type: 'bar',
+            indexAxis: 'y',
+            data: {
+                labels: wrappedBioLabels,
+                datasets: [{
+                    label: 'Word Count Limit',
+                    data: bioData,
+                    backgroundColor: ['#EF6C00', '#00695C'],
+                    borderRadius: 4,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            },
+                            label: function(context) {
+                                return context.raw + ' Words';
+                            }
+                        }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Instructor Bio Word Limits',
+                        font: { size: 14, weight: 'bold' }
+                    }
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Max Words' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
